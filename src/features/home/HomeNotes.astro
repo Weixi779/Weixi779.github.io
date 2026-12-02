@@ -20,7 +20,7 @@ const formatDate = (value: string) => value.replaceAll('-', ' / ');
 <aside class="home-notes" aria-labelledby="home-notes-heading">
   <header class="home-notes__header">
     <h2 id="home-notes-heading">碎碎念</h2>
-    <a href="/archive/?category=碎碎念">全部</a>
+    <a href="/archive/?category=碎碎念" aria-label="查看全部碎碎念">查看全部</a>
   </header>
   <ol class="home-notes__list" role="list">
     {notes.map((note) => (

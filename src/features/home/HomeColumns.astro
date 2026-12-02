@@ -3,8 +3,8 @@
 import type { Column } from '../columns/catalog';
 import ColumnTextLink from '../columns/ColumnTextLink.astro';
 
-interface Props { columns: Column[]; total: number }
-const { columns, total } = Astro.props;
+interface Props { columns: Column[] }
+const { columns } = Astro.props;
 ---
 
 <section class="home-columns" aria-labelledby="home-columns-heading">
@@ -13,9 +13,7 @@ const { columns, total } = Astro.props;
   </svg>
   <header>
     <h2 id="home-columns-heading">精选专栏</h2>
-    <span class="hint mouse-hint">悬停左侧预览，点击进入专栏或单篇文章</span>
-    <span class="hint touch-hint">轻点预览，再点进入专栏</span>
-    <a href="/columns/">全部 {total} 个专栏</a>
+    <a href="/columns/" aria-label="查看全部专栏">查看全部</a>
   </header>
   <div class="shelf" style={`--rows: ${columns.length}`}>
     <span class="indicator" aria-hidden="true"></span>
@@ -64,10 +62,7 @@ const { columns, total } = Astro.props;
   header a { display: inline-flex; align-items: center; min-height: 44px; margin-left: auto; color: var(--color-accent-primary); text-decoration: none; font-size: 14px; }
   header a:hover { text-decoration: underline; text-underline-offset: 4px; }
   a:focus-visible { outline: 2px solid var(--color-accent-primary); outline-offset: 3px; }
-  .hint, small, p { color: var(--color-text-secondary); font-family: 'Weixi Sans', sans-serif; }
-  .hint { display: none; font-size: 13px; }
-  @media (min-width: 761px) and (hover: hover) and (scripting: enabled) { .mouse-hint { display: inline; } }
-  @media (min-width: 761px) and (hover: none) and (scripting: enabled) { .touch-hint { display: inline; } }
+  small, p { color: var(--color-text-secondary); font-family: 'Weixi Sans', sans-serif; }
   .shelf { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); grid-template-rows: repeat(var(--rows), max-content) 1fr; column-gap: clamp(28px, 4vw, 52px); }
   .edition { display: contents; }
   .row { grid-area: var(--row) / 1; position: relative; display: block; padding: 10px 0 18px 22px; color: inherit; text-decoration: none; }

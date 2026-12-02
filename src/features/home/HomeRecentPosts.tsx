@@ -18,7 +18,7 @@ export default function HomeRecentPosts({ posts }: { posts: HomePost[] }) {
       <header className="home-recent-posts__header">
         <h2 id="recent-posts-heading">最近写下</h2>
         <nav className="home-recent-posts__archive" aria-label="全部文章">
-          <a href="/archive/">查看更多文章</a>
+          <a href="/archive/" aria-label="查看全部文章">查看全部</a>
         </nav>
       </header>
       <ol className="home-recent-posts__list" role="list">

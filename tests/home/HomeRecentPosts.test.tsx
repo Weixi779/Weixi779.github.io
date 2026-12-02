@@ -35,7 +35,7 @@ describe('HomeRecentPosts', () => {
       expect(article.querySelector('br')).toBeNull();
     });
     expect(screen.getByRole('link', { name: '现代缓存体系探索' })).toHaveAttribute('href', '/posts/cache/');
-    expect(screen.getByRole('link', { name: '查看更多文章' })).toHaveAttribute('href', '/archive/');
+    expect(screen.getByRole('link', { name: '查看全部文章' })).toHaveAttribute('href', '/archive/');
   });
 
   it('groups the archive link with the section heading before the articles', () => {
@@ -43,7 +43,9 @@ describe('HomeRecentPosts', () => {
     const region = screen.getByRole('region', { name: '最近写下' });
     const header = region.querySelector('header')!;
     expect(within(header).getByRole('heading', { level: 2 })).toHaveTextContent('最近写下');
-    expect(within(header).getByRole('link', { name: '查看更多文章' })).toHaveAttribute('href', '/archive/');
+    const archiveLink = within(header).getByRole('link', { name: '查看全部文章' });
+    expect(archiveLink).toHaveTextContent('查看全部');
+    expect(archiveLink).toHaveAttribute('href', '/archive/');
     expect(container.querySelectorAll('a[href="/archive/"]')).toHaveLength(1);
     expect(header.compareDocumentPosition(screen.getByRole('list')) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
   });

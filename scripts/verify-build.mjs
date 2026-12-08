@@ -208,11 +208,18 @@ if (!existsSync(distRoot)) {
   }
 
   const htmlPages = collectHtmlPages(distRoot);
+  const idsByPage = new Map();
+  const postFragmentLinks = [];
   for (const htmlPage of htmlPages) {
     const html = readFileSync(htmlPage, 'utf8');
     if (legacyPaginationRoutes.some(route => htmlPage === routeOutputPath(route))) continue;
     const page = new JSDOM(html);
     const document = page.window.document;
+    idsByPage.set(htmlPage, new Set(Array.from(document.querySelectorAll('[id]'), element => element.id)));
+    for (const link of document.querySelectorAll('a[href^="/posts/"][href*="#"], a[href^="/en/posts/"][href*="#"]')) {
+      const href = link.getAttribute('href');
+      postFragmentLinks.push({ source: htmlPage, href });
+    }
     const timelinePage = htmlPage === routeOutputPath('/about/timeline/');
     const bannerlessPage = timelinePage || htmlPage === routeOutputPath('/fonts/');
     if (timelinePage && (!document.querySelector('.life-timeline .timeline-toolbar') || !document.querySelector('.life-timeline')?.closest('astro-island[client="load"]'))) {
@@ -301,9 +308,24 @@ if (!existsSync(distRoot)) {
     }
   }
 
+  for (const { source, href } of postFragmentLinks) {
+    const fragment = href.slice(href.indexOf('#') + 1);
+    if (!fragment) continue;
+
+    const target = localUrlOutputPath(href);
+    const targetIds = idsByPage.get(target) ?? idsByPage.get(join(target, 'index.html'));
+    try {
+      if (targetIds?.has(fragment) || targetIds?.has(decodeURIComponent(fragment))) continue;
+    } catch {
+      fail(`invalid post anchor ${href} in ${source}`);
+      continue;
+    }
+    fail(`broken post anchor ${href} in ${source}`);
+  }
+
   if (process.exitCode !== 1) {
     console.log(
-      `Verified ${postPages.length} post pages, ${requiredRoutes.length} required routes, ${requiredFontAssets.length} font assets, the RSS feed, and internal links across ${htmlPages.length} HTML pages.`,
+      `Verified ${postPages.length} post pages, ${requiredRoutes.length} required routes, ${requiredFontAssets.length} font assets, the RSS feed, internal links, and post anchors across ${htmlPages.length} HTML pages.`,
     );
   }
 }

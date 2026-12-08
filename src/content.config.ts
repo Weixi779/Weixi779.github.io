@@ -23,7 +23,10 @@ const posts = defineCollection({
     slug: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/u),
     publishedAt: z.string().regex(/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}$/u),
     summary: optionalString,
-    tags: stringList,
+    tags: stringList.refine(
+      (tags) => !(tags.includes('人生') && tags.includes('代码人生')),
+      '「人生」与「代码人生」不能同时使用。',
+    ),
     category: z.string(),
     hero: optionalString,
     heroNight: optionalString,

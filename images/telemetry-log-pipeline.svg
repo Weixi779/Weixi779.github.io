@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="352" viewBox="0 0 980 352" role="img" aria-labelledby="title desc">
+<title id="title">LogRecorder horizontal processing pipeline</title>
+<desc id="desc">A live Logger call enters LogRecorder, passes the minimumLevel gate, builds a LogRecord once, runs LogEnricher processors synchronously with active context such as TraceScope.current, then runs LogRedactor processors once before fanning out to console and file or remote exporters. Replayed archived records enter LogRedactor directly after gating, skipping enrichers.</desc>
+<style>
+:root { --ink:#343a40; --muted:#686f77; --paper:#fafaf8; --box:#ffffff; --wrap:#edf3f8; --accent:#3472aa; --border:#b8c4ce; }
+@media (prefers-color-scheme:dark) { :root { --ink:#e7eff8; --muted:#a9bad1; --paper:#101c32; --box:#192b44; --wrap:#223e56; --accent:#71c8ee; --border:#506883; } }
+@font-face { font-family:SketchHand; src:url(data:font/woff2;base64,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) format('woff2'); }
+text { font-family:SketchHand,'Kaiti SC',serif; font-size:17px; fill:var(--ink); }
+.title-label { font-size:18px; }
+.sub { font-size:13px; fill:var(--muted); }
+.tag { font-size:12.5px; fill:var(--muted); }
+.note { font-size:14px; fill:var(--muted); }
+.sketch,.arrow,.dashed-arrow { stroke:var(--ink); stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+.arrow,.dashed-arrow { fill:none; }
+.dashed-arrow { stroke:var(--muted); stroke-dasharray:4 4; }
+.accent-arrow { stroke:var(--accent); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+.boundary { stroke:var(--border); stroke-width:1.5; stroke-dasharray:5 5; stroke-linecap:round; stroke-linejoin:round; fill:var(--paper); }
+</style>
+
+<!-- Logger entry -->
+<path class="sketch" fill="var(--box)" d="M 24 128 Q 83.68 129.1 138 128.5 Q 148.7 128.4 148 138.8 L 147.4 180 Q 148.5 190.5 137.5 189.6 Q 78.32 189.12 24 190.5 Q 13.3 189.6 14 180 L 14.6 137.2 Q 13.5 127.5 24 128 Z"/>
+<text x="81" y="154" text-anchor="middle" class="title-label">Logger</text>
+<text x="81" y="175" text-anchor="middle" class="sub">local metadata</text>
+
+<path class="arrow" d="M 150 159 Q 172 157.9 194 159 M 187 154 L 194 159 L 187 164"/>
+
+<!-- LogRecorder boundary -->
+<path class="boundary" d="M 188 22 Q 483.76 20.9 756 22.5 Q 766.7 22.4 766 32.8 L 765.4 298 Q 766.5 308.5 755.5 307.6 Q 460.24 308.88 188 308.5 Q 177.3 307.6 178 298 L 178.6 31.2 Q 177.5 21.5 188 22 Z"/>
+<path d="M 398 22 H 546" stroke="var(--paper)" stroke-width="8"/>
+<text x="472" y="28" text-anchor="middle" class="title-label">LogRecorder</text>
+
+<!-- Step 1: Level Gate -->
+<path class="sketch" fill="var(--box)" d="M 206 128 Q 252.16 129.1 294 128.5 Q 304.7 128.4 304 138.8 L 303.4 180 Q 304.5 190.5 293.5 189.6 Q 247.84 189.12 206 190.5 Q 195.3 189.6 196 180 L 196.6 137.2 Q 195.5 127.5 206 128 Z"/>
+<text x="250" y="154" text-anchor="middle">Level Gate</text>
+<text x="250" y="175" text-anchor="middle" class="sub">minimumLevel</text>
+
+<path class="arrow" d="M 306 159 Q 321 157.9 336 159 M 329 154 L 336 159 L 329 164"/>
+<text x="321" y="149" text-anchor="middle" class="tag">pass</text>
+
+<!-- Step 2: Build Record -->
+<path class="sketch" fill="var(--box)" d="M 348 128 Q 399.36 126.9 446 128.5 Q 456.7 128.4 456 138.8 L 455.4 180 Q 456.5 190.5 445.5 189.6 Q 394.64 190.88 348 190.5 Q 337.3 189.6 338 180 L 338.6 137.2 Q 337.5 127.5 348 128 Z"/>
+<text x="397" y="154" text-anchor="middle">Build Record</text>
+<text x="397" y="175" text-anchor="middle" class="sub">eval once</text>
+
+<path class="arrow" d="M 458 159 Q 471 157.9 484 159 M 477 154 L 484 159 L 477 164"/>
+
+<!-- Step 3: Enrichers + Active Context -->
+<path class="sketch" fill="var(--wrap)" d="M 496 126 Q 551.52 127.1 602 126.5 Q 612.7 126.4 612 136.8 L 611.4 182 Q 612.5 192.5 601.5 191.6 Q 546.48 191.12 496 192.5 Q 485.3 191.6 486 182 L 486.6 135.2 Q 485.5 125.5 496 126 Z"/>
+<text x="549" y="154" text-anchor="middle">LogEnricher[]</text>
+<text x="549" y="176" text-anchor="middle" class="sub">sync context</text>
+
+<path class="sketch" fill="var(--paper)" stroke-dasharray="4 4" d="M 481 46 Q 552.12 44.9 617 46.5 Q 627.7 46.4 627 56.8 L 626.4 86 Q 627.5 96.5 616.5 95.6 Q 545.88 96.88 481 96.5 Q 470.3 95.6 471 86 L 471.6 55.2 Q 470.5 45.5 481 46 Z"/>
+<text x="549" y="68" text-anchor="middle" style="font-size:15.5px;">Active Context</text>
+<text x="549" y="86" text-anchor="middle" class="sub">TraceScope.current</text>
+<path class="dashed-arrow" d="M 549 98 Q 550 111 549 124 M 544 117 L 549 124 L 554 117"/>
+
+<path class="accent-arrow" d="M 614 159 Q 625 157.9 636 159 M 629 154 L 636 159 L 629 164"/>
+
+<!-- Step 4: Redactors + Replay entry -->
+<path class="sketch" fill="var(--wrap)" d="M 648 126 Q 697.28 127.1 742 126.5 Q 752.7 126.4 752 136.8 L 751.4 182 Q 752.5 192.5 741.5 191.6 Q 692.72 191.12 648 192.5 Q 637.3 191.6 638 182 L 638.6 135.2 Q 637.5 125.5 648 126 Z"/>
+<text x="695" y="154" text-anchor="middle">LogRedactor[]</text>
+<text x="695" y="176" text-anchor="middle" class="sub">redact once</text>
+
+<path class="sketch" fill="var(--box)" stroke-dasharray="4 4" d="M 592 234 Q 670.4 232.9 742 234.5 Q 752.7 234.4 752 244.8 L 751.4 276 Q 752.5 286.5 741.5 285.6 Q 663.6 286.88 592 286.5 Q 581.3 285.6 582 276 L 582.6 243.2 Q 581.5 233.5 592 234 Z"/>
+<text x="667" y="256" text-anchor="middle" style="font-size:15.5px;">Replay record(_:)</text>
+<text x="667" y="275" text-anchor="middle" class="sub">archived, gated</text>
+<path class="dashed-arrow" d="M 695 232 Q 694 213 695 194 M 690 201 L 695 194 L 700 201"/>
+
+<!-- Fan-out to exporters -->
+<path class="accent-arrow" d="M 754 148 Q 778 124 798 106 M 789 105 L 798 106 L 795 114"/>
+<path class="accent-arrow" d="M 754 170 Q 778 194 798 212 M 795 204 L 798 212 L 789 213"/>
+
+<!-- Exporters -->
+<path class="sketch" fill="var(--box)" d="M 810 72 Q 886.32 73.1 956 72.5 Q 966.7 72.4 966 82.8 L 965.4 124 Q 966.5 134.5 955.5 133.6 Q 879.68 133.12 810 134.5 Q 799.3 133.6 800 124 L 800.6 81.2 Q 799.5 71.5 810 72 Z"/>
+<text x="883" y="98" text-anchor="middle">Console Exporter</text>
+<text x="883" y="119" text-anchor="middle" class="sub">CallSiteLogExporter</text>
+
+<path class="sketch" fill="var(--box)" d="M 810 184 Q 886.32 182.9 956 184.5 Q 966.7 184.4 966 194.8 L 965.4 236 Q 966.5 246.5 955.5 245.6 Q 879.68 246.88 810 246.5 Q 799.3 245.6 800 236 L 800.6 193.2 Q 799.5 183.5 810 184 Z"/>
+<text x="883" y="210" text-anchor="middle">File / Remote</text>
+<text x="883" y="231" text-anchor="middle" class="sub">LogExporter</text>
+
+<!-- Bottom note -->
+<text x="490" y="336" text-anchor="middle" class="note">Metadata flows through every processor; replay skips enrichers</text>
+</svg>

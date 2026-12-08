@@ -5,8 +5,20 @@
     <link>https://weixi779.github.io/</link>
     <description>个人博客记录成长</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 22 Nov 2026 12:30:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 04:00:00 GMT</lastBuildDate>
     <atom:link href="https://weixi779.github.io/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>面向 Apple 平台的原生遥测设计</title>
+      <link>https://weixi779.github.io/posts/apple-native-telemetry-design/</link>
+      <guid isPermaLink="true">https://weixi779.github.io/posts/apple-native-telemetry-design/</guid>
+      <pubDate>Fri, 01 Jan 2027 04:00:00 GMT</pubDate>
+      <description>从日志系统到遥测系统，回答上次没有答完的问题，也弥补上一次的遗憾。</description>
+      <category>备忘录</category>
+      <category>iOS</category>
+      <category>Swift</category>
+      <category>架构</category>
+      <category>可观测性</category>
+    </item>
     <item>
       <title>新的大版本号：第五年的后日谈</title>
       <link>https://weixi779.github.io/posts/developer-journey-year-5/</link>
@@ -15,7 +27,6 @@
       <description>不再急着向世界证明什么，只管带着热爱，认真走下去。</description>
       <category>后日谈</category>
       <category>代码人生</category>
-      <category>人生</category>
     </item>
     <item>
       <title>AI 与爱</title>
@@ -36,8 +47,7 @@
       <category>备忘录</category>
       <category>iOS</category>
       <category>Swift</category>
-      <category>Codable</category>
-      <category>JSON</category>
+      <category>数据解析</category>
       <category>技术演进</category>
     </item>
     <item>
@@ -48,7 +58,6 @@
       <description>一个把事做对的人，在一个不需要他的地方，等一场没有来的回响。</description>
       <category>碎碎念</category>
       <category>代码人生</category>
-      <category>职场</category>
       <category>创作</category>
     </item>
     <item>
@@ -61,7 +70,6 @@
       <category>iOS</category>
       <category>UIKit</category>
       <category>性能优化</category>
-      <category>Instruments</category>
     </item>
     <item>
       <title>热爱也有难以回答的问题</title>
@@ -70,8 +78,8 @@
       <pubDate>Thu, 24 Sep 2026 06:51:29 GMT</pubDate>
       <description>从编程与开源出发，记录热爱、创作与自我安慰，以及那些作出选择以后仍然存在的问题。</description>
       <category>后日谈</category>
+      <category>代码人生</category>
       <category>创作</category>
-      <category>人生</category>
       <category>哲学</category>
     </item>
     <item>
@@ -94,7 +102,7 @@
       <category>备忘录</category>
       <category>iOS</category>
       <category>架构</category>
-      <category>图片</category>
+      <category>图像处理</category>
       <category>缓存</category>
       <category>技术演进</category>
     </item>
@@ -133,7 +141,6 @@
       <category>AI</category>
       <category>代码人生</category>
       <category>游戏</category>
-      <category>影视</category>
     </item>
     <item>
       <title>告别 Rakuten</title>
@@ -142,7 +149,6 @@
       <pubDate>Wed, 15 Apr 2026 16:00:00 GMT</pubDate>
       <description>这些点滴，都是我未来成长不可或缺的土壤。</description>
       <category>碎碎念</category>
-      <category>人生</category>
       <category>代码人生</category>
     </item>
     <item>
@@ -164,7 +170,7 @@
       <category>备忘录</category>
       <category>iOS</category>
       <category>架构</category>
-      <category>日志</category>
+      <category>可观测性</category>
     </item>
     <item>
       <title>网络层工程范式迁移</title>
@@ -186,8 +192,6 @@
       <description>梳理 iOS Markdown 中的 LaTeX 提取、解析、渲染与双引擎兜底方案。</description>
       <category>备忘录</category>
       <category>iOS</category>
-      <category>Markdown</category>
-      <category>LaTeX</category>
       <category>渲染</category>
     </item>
     <item>
@@ -197,9 +201,7 @@
       <pubDate>Mon, 04 Aug 2025 05:50:04 GMT</pubDate>
       <description>记录一次日本出差中的通勤、饮食与群像，以及对异地生活的观察。</description>
       <category>后日谈</category>
-      <category>出差</category>
-      <category>旅行</category>
-      <category>文化</category>
+      <category>人生</category>
     </item>
     <item>
       <title>谈谈iOS图片压缩</title>
@@ -209,7 +211,6 @@
       <description>从图片格式、压缩策略到实践细节，系统梳理 iOS 图片压缩。</description>
       <category>备忘录</category>
       <category>iOS</category>
-      <category>图片压缩</category>
       <category>图像处理</category>
       <category>算法</category>
     </item>
@@ -242,7 +243,6 @@
       <category>备忘录</category>
       <category>iOS</category>
       <category>Swift</category>
-      <category>语言设计</category>
       <category>技术演进</category>
     </item>
     <item>
@@ -273,9 +273,8 @@
       <description>从占地面积、启发式到贪心策略，整理沙盒建造中的搜索算法。</description>
       <category>备忘录</category>
       <category>Unity</category>
-      <category>沙盒建造</category>
+      <category>游戏</category>
       <category>算法</category>
-      <category>搜索</category>
     </item>
     <item>
       <title>沙盒建造游戏设计(3) - 状态模式</title>
@@ -285,9 +284,8 @@
       <description>用状态模式组织沙盒建造交互，并处理 UI 切换与监听周期中的问题。</description>
       <category>备忘录</category>
       <category>Unity</category>
-      <category>沙盒建造</category>
+      <category>游戏</category>
       <category>设计模式</category>
-      <category>状态模式</category>
     </item>
     <item>
       <title>沙盒建造游戏设计(2) - 命令模式</title>
@@ -297,9 +295,8 @@
       <description>用命令模式组织沙盒建造操作，为撤销、重做与扩展能力打下基础。</description>
       <category>备忘录</category>
       <category>Unity</category>
-      <category>沙盒建造</category>
+      <category>游戏</category>
       <category>设计模式</category>
-      <category>命令模式</category>
     </item>
     <item>
       <title>尼尔机械纪元</title>
@@ -318,8 +315,7 @@
       <description>实现沙盒建造游戏中的边界移动、拖拽、缩放与相机状态控制。</description>
       <category>备忘录</category>
       <category>Unity</category>
-      <category>沙盒建造</category>
-      <category>相机控制</category>
+      <category>游戏</category>
     </item>
     <item>
       <title>Quest3与旁路由</title>
@@ -328,10 +324,8 @@
       <pubDate>Sat, 06 Apr 2024 04:53:55 GMT</pubDate>
       <description>记录用 Mac mini 搭建旁路由，为 Quest 3 提供稳定网络的完整过程。</description>
       <category>备忘录</category>
-      <category>折腾</category>
-      <category>VR</category>
       <category>网络</category>
-      <category>旁路由</category>
+      <category>折腾</category>
     </item>
     <item>
       <title>浅谈图片压缩</title>
@@ -341,7 +335,6 @@
       <description>从图像大小与编码原理出发，梳理二分法、Luban 与融合压缩算法。</description>
       <category>备忘录</category>
       <category>iOS</category>
-      <category>图片压缩</category>
       <category>图像处理</category>
       <category>算法</category>
     </item>
@@ -353,8 +346,7 @@
       <description>记录 Unity 接入 iOS 震动与系统声音时的方案、排查过程和踩坑。</description>
       <category>备忘录</category>
       <category>iOS</category>
-      <category>触觉反馈</category>
-      <category>系统声音</category>
+      <category>UIKit</category>
     </item>
     <item>
       <title>浅谈Swift模型解析</title>
@@ -376,9 +368,8 @@
       <description>从 iOS 组件化的历史与现实出发，重新理解 CTMediator 的设计取舍。</description>
       <category>备忘录</category>
       <category>iOS</category>
+      <category>架构</category>
       <category>技术演进</category>
-      <category>组件化</category>
-      <category>路由</category>
     </item>
     <item>
       <title>甚至没有机会告别</title>
@@ -388,7 +379,6 @@
       <description>已经上班，却还在写论文、等答辩。直到回了一趟学校，才真正觉得自己毕业了。</description>
       <category>后日谈</category>
       <category>人生</category>
-      <category>代码人生</category>
     </item>
     <item>
       <title>毕业论文致谢</title>

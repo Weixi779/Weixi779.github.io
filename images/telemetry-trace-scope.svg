@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="376" viewBox="0 0 980 376" role="img" aria-labelledby="title desc">
+<title id="title">Span lifecycle in withSpan</title>
+<desc id="desc">Tracer.startSpan creates an active Span, optionally consulting TraceSampler for a root and beginning an Instruments signpost interval. Inside withSpan, the operation closure receives a mutable Span handle while TraceScope.current propagates the immutable SpanContext to child spans and log enrichers. After the closure exits, Tracer.endSpan closes any signpost interval and delivers the immutable snapshot of a recorded span to SpanExporter.</desc>
+<style>
+:root { --ink:#343a40; --muted:#686f77; --paper:#fafaf8; --box:#ffffff; --wrap:#edf3f8; --accent:#3472aa; --border:#b8c4ce; }
+@media (prefers-color-scheme:dark) { :root { --ink:#e7eff8; --muted:#a9bad1; --paper:#101c32; --box:#192b44; --wrap:#223e56; --accent:#71c8ee; --border:#506883; } }
+@font-face { font-family:SketchHand; src:url(data:font/woff2;base64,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) format('woff2'); }
+text { font-family:SketchHand,'Kaiti SC',serif; font-size:17px; fill:var(--ink); }
+.title-label { font-size:17.5px; }
+.chip-title { font-size:15px; }
+.sub { font-size:13px; fill:var(--muted); }
+.note { font-size:13.5px; fill:var(--muted); }
+.sketch,.arrow,.dashed-arrow { stroke:var(--ink); stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
+.arrow,.dashed-arrow { fill:none; }
+.dashed-arrow { stroke:var(--muted); stroke-dasharray:4 4; }
+.accent-arrow { stroke:var(--accent); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; fill:none; }
+.boundary { stroke:var(--border); stroke-width:1.5; stroke-dasharray:5 5; stroke-linecap:round; stroke-linejoin:round; fill:var(--paper); }
+</style>
+
+<!-- LEFT: Start lifecycle -->
+<path class="sketch" fill="var(--paper)" stroke-dasharray="4 4" d="M 26 26 Q 130.4 27.1 226 26.5 Q 236.7 26.4 236 36.8 L 235.4 70 Q 236.5 80.5 225.5 79.6 Q 121.6 79.12 26 80.5 Q 15.3 79.6 16 70 L 16.6 35.2 Q 15.5 25.5 26 26 Z"/>
+<text x="126" y="49" text-anchor="middle" class="chip-title">TraceSampler</text>
+<text x="126" y="68" text-anchor="middle" class="sub">root decision once</text>
+<path class="dashed-arrow" d="M 126 82 Q 127 98 126 114 M 121 107 L 126 114 L 131 107"/>
+
+<path class="sketch" fill="var(--wrap)" d="M 26 116 Q 130.4 114.9 226 116.5 Q 236.7 116.4 236 126.8 L 235.4 172 Q 236.5 182.5 225.5 181.6 Q 121.6 182.88 26 182.5 Q 15.3 181.6 16 172 L 16.6 125.2 Q 15.5 115.5 26 116 Z"/>
+<text x="126" y="144" text-anchor="middle" class="title-label">Tracer.startSpan</text>
+<text x="126" y="166" text-anchor="middle" class="sub">create active Span</text>
+
+<path class="dashed-arrow" d="M 126 184 Q 127 204 126 224 M 121 217 L 126 224 L 131 217"/>
+<path class="sketch" fill="var(--paper)" stroke-dasharray="4 4" d="M 26 226 Q 130.4 227.1 226 226.5 Q 236.7 226.4 236 236.8 L 235.4 270 Q 236.5 280.5 225.5 279.6 Q 121.6 279.12 26 280.5 Q 15.3 279.6 16 270 L 16.6 235.2 Q 15.5 225.5 26 226 Z"/>
+<text x="126" y="249" text-anchor="middle" class="chip-title">SignpostTracer</text>
+<text x="126" y="268" text-anchor="middle" class="sub">beginInterval</text>
+
+<!-- Arrow into Active Scope -->
+<path class="accent-arrow" d="M 238 149 Q 255 147.9 272 149 M 265 144 L 272 149 L 265 154"/>
+
+<!-- CENTER: Active Scope -->
+<path class="boundary" d="M 284 22 Q 494.48 20.9 688 22.5 Q 698.7 22.4 698 32.8 L 697.4 306 Q 698.5 316.5 687.5 315.6 Q 477.52 316.88 284 316.5 Q 273.3 315.6 274 306 L 274.6 31.2 Q 273.5 21.5 284 22 Z"/>
+<path d="M 314 22 H 658" stroke="var(--paper)" stroke-width="8"/>
+<text x="486" y="28" text-anchor="middle" class="title-label">Active Scope (withSpan)</text>
+
+<!-- Implicit @TaskLocal band -->
+<path class="sketch" fill="var(--box)" d="M 308 52 Q 493.52 53.1 664 52.5 Q 674.7 52.4 674 62.8 L 673.4 100 Q 674.5 110.5 663.5 109.6 Q 478.48 109.12 308 110.5 Q 297.3 109.6 298 100 L 298.6 61.2 Q 297.5 51.5 308 52 Z"/>
+<text x="486" y="76" text-anchor="middle">@TaskLocal TraceScope.current</text>
+<text x="486" y="96" text-anchor="middle" class="sub">immutable SpanContext (read-only)</text>
+
+<path class="dashed-arrow" d="M 388 112 Q 389 123 388 134 M 383 127 L 388 134 L 393 127"/>
+<path class="dashed-arrow" d="M 584 112 Q 585 123 584 134 M 579 127 L 584 134 L 589 127"/>
+
+<path class="sketch" fill="var(--paper)" stroke-dasharray="4 4" d="M 308 136 Q 390.56 134.9 466 136.5 Q 476.7 136.4 476 146.8 L 475.4 174 Q 476.5 184.5 465.5 183.6 Q 383.44 184.88 308 184.5 Q 297.3 183.6 298 174 L 298.6 145.2 Q 297.5 135.5 308 136 Z"/>
+<text x="387" y="157" text-anchor="middle" class="chip-title">Child withSpan</text>
+<text x="387" y="174" text-anchor="middle" class="sub">inherits parent</text>
+
+<path class="sketch" fill="var(--paper)" stroke-dasharray="4 4" d="M 506 136 Q 588.56 137.1 664 136.5 Q 674.7 136.4 674 146.8 L 673.4 174 Q 674.5 184.5 663.5 183.6 Q 581.44 183.12 506 184.5 Q 495.3 183.6 496 174 L 496.6 145.2 Q 495.5 135.5 506 136 Z"/>
+<text x="585" y="157" text-anchor="middle" class="chip-title">LogEnricher</text>
+<text x="585" y="174" text-anchor="middle" class="sub">.traceParent</text>
+
+<!-- Explicit Span closure band -->
+<path class="sketch" fill="var(--wrap)" d="M 308 214 Q 493.52 212.9 664 214.5 Q 674.7 214.4 674 224.8 L 673.4 274 Q 674.5 284.5 663.5 283.6 Q 478.48 284.88 308 284.5 Q 297.3 283.6 298 274 L 298.6 223.2 Q 297.5 213.5 308 214 Z"/>
+<text x="486" y="244" text-anchor="middle">Operation Closure (explicit Span)</text>
+<text x="486" y="267" text-anchor="middle" class="sub">setMetadata / addEvent (no end())</text>
+
+<!-- Arrow out of Active Scope -->
+<path class="accent-arrow" d="M 700 149 Q 720 147.9 740 149 M 733 144 L 740 149 L 733 154"/>
+
+<!-- RIGHT: End lifecycle -->
+<path class="sketch" fill="var(--box)" d="M 752 26 Q 857.44 27.1 954 26.5 Q 964.7 26.4 964 36.8 L 963.4 70 Q 964.5 80.5 953.5 79.6 Q 848.56 79.12 752 80.5 Q 741.3 79.6 742 70 L 742.6 35.2 Q 741.5 25.5 752 26 Z"/>
+<text x="853" y="49" text-anchor="middle" class="chip-title">SpanExporter</text>
+<text x="853" y="68" text-anchor="middle" class="sub">sync snapshot</text>
+<path class="accent-arrow" d="M 853 114 Q 852 98 853 82 M 848 89 L 853 82 L 858 89"/>
+
+<path class="sketch" fill="var(--wrap)" d="M 752 116 Q 857.44 114.9 954 116.5 Q 964.7 116.4 964 126.8 L 963.4 172 Q 964.5 182.5 953.5 181.6 Q 848.56 182.88 752 182.5 Q 741.3 181.6 742 172 L 742.6 125.2 Q 741.5 115.5 752 116 Z"/>
+<text x="853" y="144" text-anchor="middle" class="title-label">Tracer.endSpan</text>
+<text x="853" y="166" text-anchor="middle" class="sub">freeze SpanRecord</text>
+
+<path class="dashed-arrow" d="M 853 184 Q 854 204 853 224 M 848 217 L 853 224 L 858 217"/>
+<path class="sketch" fill="var(--paper)" stroke-dasharray="4 4" d="M 752 226 Q 857.44 227.1 954 226.5 Q 964.7 226.4 964 236.8 L 963.4 270 Q 964.5 280.5 953.5 279.6 Q 848.56 279.12 752 280.5 Q 741.3 279.6 742 270 L 742.6 235.2 Q 741.5 225.5 752 226 Z"/>
+<text x="853" y="249" text-anchor="middle" class="chip-title">SignpostTracer</text>
+<text x="853" y="268" text-anchor="middle" class="sub">endInterval</text>
+
+<!-- Bottom note -->
+<text x="490" y="352" text-anchor="middle" class="note">Explicit Span mutates the active operation; implicit TraceScope propagates only SpanContext</text>
+</svg>

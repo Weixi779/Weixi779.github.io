@@ -103,6 +103,16 @@
     ]
   },
   {
+    "slug": "client-telemetry",
+    "title": "客户端遥测系统",
+    "intro": "从 print 改成 log，再从 log 变成结构化的遥测系统。",
+    "prominence": "small",
+    "articles": [
+      "ios-logging-system-design",
+      "apple-native-telemetry-design"
+    ]
+  },
+  {
     "slug": "curtain-call",
     "title": "谢幕",
     "intro": "遗憾？惆怅？当最后一行致谢从屏幕顶端消失，真正留给观众的思考才刚刚开始。",

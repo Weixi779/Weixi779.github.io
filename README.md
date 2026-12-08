@@ -57,7 +57,7 @@ docs/                 网站设计说明；drafts/ 保存不参与构建的文�
 
 ## 本地开发
 
-使用 Node.js 24，与 GitHub Actions 的构建环境保持一致。
+使用 Node.js 26，与 GitHub Actions 的构建环境保持一致。
 
 ```bash
 npm ci

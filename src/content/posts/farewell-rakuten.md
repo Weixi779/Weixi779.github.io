@@ -3,7 +3,7 @@ title: "告别 Rakuten"
 summary: "这些点滴，都是我未来成长不可或缺的土壤。"
 slug: farewell-rakuten
 publishedAt: "2026-04-16 00:00:00"
-tags: [人生, 代码人生]
+tags: [代码人生]
 category: 碎碎念
 toc: false
 draft: false

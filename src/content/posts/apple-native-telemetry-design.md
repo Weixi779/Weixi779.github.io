@@ -1,5 +1,6 @@
 ---
 title: "面向 Apple 平台的原生遥测设计"
+recommended: true
 slug: apple-native-telemetry-design
 publishedAt: "2027-01-01 12:00:00"
 summary: "从日志系统到遥测系统，回答上次没有答完的问题，也弥补上一次的遗憾。"

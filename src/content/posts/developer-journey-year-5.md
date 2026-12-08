@@ -1,9 +1,10 @@
 ---
 title: "新的大版本号：第五年的后日谈"
+recommended: true
 slug: developer-journey-year-5
 publishedAt: "2026-11-22 20:30:00"
 summary: "不再急着向世界证明什么，只管带着热爱，认真走下去。"
-tags: [代码人生, 人生]
+tags: [代码人生]
 category: 后日谈
 hero: /images/developer-journey-year-5.webp
 heroLayout: wide

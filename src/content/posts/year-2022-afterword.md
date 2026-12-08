@@ -3,7 +3,7 @@ title: "甚至没有机会告别"
 summary: "已经上班，却还在写论文、等答辩。直到回了一趟学校，才真正觉得自己毕业了。"
 slug: year-2022-afterword
 publishedAt: "2022-12-27 00:00:00"
-tags: [人生, 代码人生]
+tags: [人生]
 category: 后日谈
 hero: /images/year-2022-afterword.webp
 heroLayout: illustration

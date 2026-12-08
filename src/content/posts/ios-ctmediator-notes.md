@@ -3,7 +3,7 @@ title: 关于CTMediator杂谈
 slug: ios-ctmediator-notes
 publishedAt: "2023-06-18 16:39:29"
 summary: "从 iOS 组件化的历史与现实出发，重新理解 CTMediator 的设计取舍。"
-tags: [iOS, 技术演进, 组件化, 路由]
+tags: [iOS, 架构, 技术演进]
 category: 备忘录
 toc: true
 math: true

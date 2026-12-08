@@ -3,7 +3,7 @@ title: "只是想暂存一段 JSON"
 slug: storing-json-with-codable
 publishedAt: "2026-11-05 15:50:47"
 summary: "从一个分页游标出发，重新检查 JSON 的相等与数字边界，留下了自己的思考"
-tags: [iOS, Swift, Codable, JSON, 技术演进]
+tags: [iOS, Swift, 数据解析, 技术演进]
 category: "备忘录"
 hero: /images/storing-json-with-codable.webp
 heroLayout: illustration
